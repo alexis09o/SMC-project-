@@ -1,0 +1,6 @@
+{
+  "appId": "com.yourname.smcanalyzer",
+  "appName": "SMC Analyzer",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
